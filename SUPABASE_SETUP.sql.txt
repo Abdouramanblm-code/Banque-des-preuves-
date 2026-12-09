@@ -1,0 +1,35 @@
+-- À exécuter une seule fois dans Supabase > SQL Editor > New query.
+-- Ce réglage permet aux visiteurs de consulter et proposer des épreuves.
+-- Les visiteurs ne peuvent pas supprimer ou modifier les fichiers déjà déposés.
+
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values (
+  'examens',
+  'examens',
+  true,
+  15728640,
+  array['application/pdf', 'image/jpeg', 'image/png', 'image/webp', 'image/gif']
+)
+on conflict (id) do update set
+  public = excluded.public,
+  file_size_limit = excluded.file_size_limit,
+  allowed_mime_types = excluded.allowed_mime_types;
+
+-- Consultation des fichiers du bucket public et de leurs listes.
+drop policy if exists "Lecture publique des examens" on storage.objects;
+create policy "Lecture publique des examens"
+on storage.objects for select
+to anon, authenticated
+using (bucket_id = 'examens');
+
+-- Dépôt public limité aux dossiers L1/L2/L3 et filières SIN/RIM/SBM.
+-- Aucune politique d'UPDATE ou DELETE n'est créée pour les visiteurs.
+drop policy if exists "Dépôt public des examens" on storage.objects;
+create policy "Dépôt public des examens"
+on storage.objects for insert
+to anon, authenticated
+with check (
+  bucket_id = 'examens'
+  and (storage.foldername(name))[1] in ('L1', 'L2', 'L3')
+  and (storage.foldername(name))[2] in ('SIN', 'RIM', 'SBM')
+);

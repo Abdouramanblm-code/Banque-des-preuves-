@@ -1,0 +1,128 @@
+    <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Retrouvez les épreuves de Sciences Biomédicales classées par niveau et par filière.">
+    <meta name="theme-color" content="#102a43">
+    <title>Banque des Épreuves | Sciences Biomédicales</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="JavaScript.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Accueil — Banque des Épreuves">
+                <span class="brand-mark" aria-hidden="true">SB</span>
+                <span class="brand-name">Sciences <strong>Biomédicales</strong></span>
+            </a>
+            <span class="header-note">Ressources pédagogiques</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="page-title">
+            <div class="hero-content">
+                <p class="eyebrow">Votre espace de révision</p>
+                <h1 id="page-title">Banque des <span>Épreuves</span></h1>
+                <p class="hero-description">Retrouvez et consultez les épreuves de votre filière, classées par niveau d’études.</p>
+                <a class="hero-link" href="#catalogue">Explorer les épreuves <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-decoration" aria-hidden="true"><span>＋</span><span>＋</span><span>＋</span></div>
+        </section>
+
+        <section class="motivation" aria-label="Message d’encouragement">
+            <span class="motivation-icon" aria-hidden="true">✦</span>
+            <p><strong>Un pas à la fois.</strong> Croyez en vous et persévérez : chaque effort vous rapproche de la réussite.</p>
+        </section>
+
+        <section class="catalogue" id="catalogue" aria-labelledby="catalogue-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">La bibliothèque</p>
+                    <h2 id="catalogue-title">Choisissez votre parcours</h2>
+                </div>
+                <p class="section-hint">Sélectionnez un niveau pour afficher les filières.</p>
+            </div>
+
+            <div class="search-wrap">
+                <label class="sr-only" for="recherche">Rechercher une épreuve, un niveau ou une filière</label>
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <input type="search" id="recherche" placeholder="Rechercher un niveau ou une filière…" autocomplete="off">
+                <button type="button" id="effacer-recherche" class="clear-search" aria-label="Effacer la recherche" hidden>Effacer</button>
+            </div>
+            <p id="resultats-recherche" class="result-count" aria-live="polite"></p>
+
+            <div class="level-group" aria-labelledby="licence-title">
+                <div class="group-heading">
+                    <span class="group-icon" aria-hidden="true">L</span>
+                    <div><h3 id="licence-title">Licence</h3><p>Trois années de formation</p></div>
+                </div>
+                <div class="level-list">
+                    <details class="level-card">
+                        <summary><span class="level-number">01</span><span class="level-name">Licence 1</span><span class="level-meta">3 filières</span><span class="chevron" aria-hidden="true">⌄</span></summary>
+                        <div class="program-list">
+                            <a class="program-card" href="LICENCE 1/L1SIN.html" data-search="licence 1 première année sin soins infirmiers">
+                                <span class="program-code">SIN</span><span class="program-description">Soins infirmiers</span><span class="program-arrow" aria-hidden="true">↗</span>
+                            </a>
+                            <a class="program-card" href="LICENCE 1/L1RIM.html" data-search="licence 1 première année rim radiologie imagerie médicale">
+                                <span class="program-code">RIM</span><span class="program-description">Radiologie et imagerie médicale</span><span class="program-arrow" aria-hidden="true">↗</span>
+                            </a>
+                            <a class="program-card" href="LICENCE 1/L1SBM.html" data-search="licence 1 première année sbm sciences biomédicales">
+                                <span class="program-code">SBM</span><span class="program-description">Sciences biomédicales</span><span class="program-arrow" aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+                    </details>
+                    <details class="level-card">
+                        <summary><span class="level-number">02</span><span class="level-name">Licence 2</span><span class="level-meta">3 filières</span><span class="chevron" aria-hidden="true">⌄</span></summary>
+                        <div class="program-list">
+                            <a class="program-card" href="LICENCE 2/L2SIN.html" data-search="licence 2 deuxième année sin soins infirmiers"><span class="program-code">SIN</span><span class="program-description">Soins infirmiers</span><span class="program-arrow" aria-hidden="true">↗</span></a>
+                            <a class="program-card" href="LICENCE 2/L2RIM.html" data-search="licence 2 deuxième année rim radiologie imagerie médicale"><span class="program-code">RIM</span><span class="program-description">Radiologie et imagerie médicale</span><span class="program-arrow" aria-hidden="true">↗</span></a>
+                            <a class="program-card" href="LICENCE 2/L2SBM.html" data-search="licence 2 deuxième année sbm sciences biomédicales"><span class="program-code">SBM</span><span class="program-description">Sciences biomédicales</span><span class="program-arrow" aria-hidden="true">↗</span></a>
+                        </div>
+                    </details>
+                    <details class="level-card">
+                        <summary><span class="level-number">03</span><span class="level-name">Licence 3</span><span class="level-meta">3 filières</span><span class="chevron" aria-hidden="true">⌄</span></summary>
+                        <div class="program-list">
+                            <a class="program-card" href="LICENCE 3/L3SIN.html" data-search="licence 3 troisième année sin soins infirmiers"><span class="program-code">SIN</span><span class="program-description">Soins infirmiers</span><span class="program-arrow" aria-hidden="true">↗</span></a>
+                            <a class="program-card" href="LICENCE 3/L3RIM.html" data-search="licence 3 troisième année rim radiologie imagerie médicale"><span class="program-code">RIM</span><span class="program-description">Radiologie et imagerie médicale</span><span class="program-arrow" aria-hidden="true">↗</span></a>
+                            <a class="program-card" href="LICENCE 3/L3SBM.html" data-search="licence 3 troisième année sbm sciences biomédicales"><span class="program-code">SBM</span><span class="program-description">Sciences biomédicales</span><span class="program-arrow" aria-hidden="true">↗</span></a>
+                        </div>
+                    </details>
+                </div>
+            </div>
+
+            <div class="level-group" aria-labelledby="master-title">
+                <div class="group-heading">
+                    <span class="group-icon master-icon" aria-hidden="true">M</span>
+                    <div><h3 id="master-title">Master</h3><p>Deux années de spécialisation</p></div>
+                </div>
+                <div class="level-list">
+                    <details class="level-card">
+                        <summary><span class="level-number">04</span><span class="level-name">Master 1</span><span class="level-meta">3 filières</span><span class="chevron" aria-hidden="true">⌄</span></summary>
+                        <div class="program-list">
+                            <div class="program-card unavailable" data-search="master 1 première année bcl"><span class="program-code">BCL</span><span class="program-description">Biologie clinique</span><span class="coming-soon">À venir</span></div>
+                            <div class="program-card unavailable" data-search="master 1 première année abo"><span class="program-code">ABO</span><span class="program-description">Filière ABO</span><span class="coming-soon">À venir</span></div>
+                            <div class="program-card unavailable" data-search="master 1 première année rim"><span class="program-code">RIM</span><span class="program-description">Radiologie et imagerie médicale</span><span class="coming-soon">À venir</span></div>
+                        </div>
+                    </details>
+                    <details class="level-card">
+                        <summary><span class="level-number">05</span><span class="level-name">Master 2</span><span class="level-meta">3 filières</span><span class="chevron" aria-hidden="true">⌄</span></summary>
+                        <div class="program-list">
+                            <div class="program-card unavailable" data-search="master 2 deuxième année bcl"><span class="program-code">BCL</span><span class="program-description">Biologie clinique</span><span class="coming-soon">À venir</span></div>
+                            <div class="program-card unavailable" data-search="master 2 deuxième année abo"><span class="program-code">ABO</span><span class="program-description">Filière ABO</span><span class="coming-soon">À venir</span></div>
+                            <div class="program-card unavailable" data-search="master 2 deuxième année rim"><span class="program-code">RIM</span><span class="program-description">Radiologie et imagerie médicale</span><span class="coming-soon">À venir</span></div>
+                        </div>
+                    </details>
+                    </div>
+                </div>
+            <p id="aucun-resultat" class="empty-state" hidden>Aucun résultat. Essayez un autre niveau ou une autre filière.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Cette page a été créée pour encourager l’excellence et faciliter vos révisions.</p>
+        <p class="footer-small">Banque des Épreuves <span aria-hidden="true">·</span> Sciences Biomédicales</p>
+    </footer>
+</body>
+</html>
